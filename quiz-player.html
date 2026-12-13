@@ -2,6 +2,10 @@
 <html lang="hu">
 <head>
 <meta charset="UTF-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self' 'unsafe-inline' https://www.gstatic.com/firebasejs/10.7.1/ https://*.firebasedatabase.app; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self'; connect-src https://*.firebasedatabase.app wss://*.firebasedatabase.app https://identitytoolkit.googleapis.com https://securetoken.googleapis.com https://www.gstatic.com/firebasejs/10.7.1/; manifest-src 'self'; worker-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+<!-- Védelem: más oldalba beágyazva a tartalom rejtett marad -->
+<style id="fb-hide">html{display:none!important}</style>
+<script>if(window.top===window.self){document.getElementById("fb-hide").remove()}</script>
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
 <title>QuizMaster — Játékos</title>
 <link rel="manifest" href="manifest.json">
@@ -733,7 +737,8 @@ if (FIREBASE_CONFIG.apiKey !== "IDE_ILLESZD_BE") {
   <button class="changelog-back" onclick="showInfoScreen()">← Vissza</button>
   <div class="changelog-title">VERZIÓ</div>
   <div class="changelog-subtitle">Fejlesztési előzmények</div>
-  <div class="cl-item"><div class="cl-ver current">3.29</div><div><div class="cl-desc">A kérdésekhez írt jelentések mostantól közvetlenül a játékból érkeznek meg a fejlesztőhöz, e-mail alkalmazás nélkül. Ha nincs kapcsolat, vagy túl gyorsan küldenél egymás után kettőt, érthető üzenetet kapsz.</div></div></div>
+  <div class="cl-item"><div class="cl-ver current">3.30</div><div><div class="cl-desc">Belső biztonsági finomítás az oldal betöltésében és megjelenítésében. A játékmenetet ez a frissítés nem érinti.</div></div></div>
+  <div class="cl-item"><div class="cl-ver">3.29</div><div><div class="cl-desc">A kérdésekhez írt jelentések mostantól közvetlenül a játékból érkeznek meg a fejlesztőhöz, e-mail alkalmazás nélkül. Ha nincs kapcsolat, vagy túl gyorsan küldenél egymás után kettőt, érthető üzenetet kapsz.</div></div></div>
   <div class="cl-item"><div class="cl-ver">3.28</div><div><div class="cl-desc">Ha egy játék indulásának pillanatában csatlakozol, érthető üzenetet kapsz: vagy a váróteremben jelezzük, hogy a következő körben léphetsz be, vagy azt látod, hogy a játék már elindult. A „nem elérhető” képernyő szövege is pontosabb lett, a játék indítása pedig megbízhatóbb.</div></div></div>
   <div class="cl-item"><div class="cl-ver">3.27</div><div><div class="cl-desc">Javítva: ha két játékosnak azonos a neve, a „ki válaszolt már” jelzés, a helyezés és a ranglista kiemelése már nem keveredik össze. Egyetlen gombbal elutasíthatod az összes függő meghívót, és a meghívás elfogadása nem kérdez rá feleslegesen a kilépésre. A kérdések kisorsolása is egyenletesebb lett.</div></div></div>
   <div class="cl-item"><div class="cl-ver">3.26</div><div><div class="cl-desc">Az alkalmazás ismét telepíthető a főképernyőre, új ikonnal; internetkapcsolat nélkül érthető tájékoztató oldal jelenik meg. Az űrlapok feliratára koppintva mostantól a hozzá tartozó mezőbe kerül a kurzor.</div></div></div>
@@ -4845,7 +4850,7 @@ window.addEventListener('appinstalled', () => hideBanner());
 </script>
 
 <!-- VERSION BADGE -->
-<div class="version-badge">Játék verzió: 3.29</div>
+<div class="version-badge">Játék verzió: 3.30</div>
 
 </body>
 </html>
